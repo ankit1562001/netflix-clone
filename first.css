@@ -1,0 +1,288 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.bg{
+background-image: url(pi.jpeg);
+height: 120vh;
+
+}
+body{
+    height: 500vh;
+    background-color: black;
+}
+.box{
+    width: 100%;
+    height: 120vh;
+    background-color: black;
+    opacity: 0.8;
+}
+nav img{
+    width: 200px;
+    margin-top: 30px;
+    margin-left: 20px;
+    
+
+}
+nav{
+    max-width: 90vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    
+}
+.btn{
+    font-size: 15px;
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 6px;
+    margin: 15px;
+}
+.lang{
+    font-size: 15px;
+    padding: 10px 14px;
+    background: none;
+    border: 2px solid white;
+    color: white;
+    border-radius: 9px;
+}
+.s{
+    color: white;
+    margin: 20px 50px;
+}
+.content{
+    margin: 140px 300px;
+}
+    .s1{
+        font-size: 40px;
+        font-family: 'oswald', sans-serif;
+        font-family: 'poppins', sans-serif;
+
+    }
+    .s2{
+         font-size: 40px;
+        font-family: 'oswald', sans-serif;
+        font-family: 'poppins', sans-serif;
+    }
+    .s3{
+         font-size: 20px;
+        font-family: 'oswald', sans-serif;
+        font-family: 'poppins', sans-serif;
+    }
+    .s4{
+        margin-top: 30px;
+        color: grey;
+    }
+    .box2{
+        display: flex;
+        
+    }
+    .box2 input{
+        padding: 18px;
+        margin: 10px 50px;
+        padding-right: 180px;
+        font-size: 20px;
+        background: none;
+        border:2px solid grey;
+        border-radius:7px ;
+
+    }
+    .btn2{
+        padding: 10px 27px;
+        margin-left: -42px;
+        margin: ;
+        
+        }
+        .line{
+            height: 30vh;
+            background: rgb(0,6,36);
+            background:radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), black;
+            border:2px solid red;
+            border-top-right-radius:250%; 
+            border-top-left-radius: 250%;
+            border-left: 0;
+            border-bottom: 0; 
+            border-right: 0;
+            margin-top: -150px;
+            position: relative;
+
+        }
+        .box3{
+         max-width: 70vw;
+         background: linear-gradient(93deg,#661d3e,#280a2b);
+         height: 15vh;
+         margin: auto;
+         border-radius: 13px;
+         color: white;
+        }
+        .p{
+            font-family: 'oswald', sans-serif;
+        font-family: 'poppins', sans-serif;
+        margin-left: 35px;
+        }
+        .p1{
+            font-size: 30px;
+            padding-top: 15px; 
+        }
+        .p2{
+            font-size: 20px;
+            color:grey ;
+        }
+        .h1{
+            color: white;
+            margin: 65px 190px;
+            font-size: 30px;
+             font-family: 'oswald', sans-serif;
+        font-family: 'poppins', sans-serif;
+        margin-bottom: 10px;
+        
+        }
+        .box4{
+            width: 100%;
+            height: 70vh;
+            background-color:black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        
+        }
+        .b{
+            width: 16vw;
+            height: 60vh;
+            background-color: #661d3e;
+            border:2px solid black ;
+            margin: 0px 10px;
+            border-radius: 15px;
+            background: linear-gradient(149deg,#192247 0%, #210e17 96.86%);
+
+
+        }
+        .b1 p{
+            color:white;
+            font-family: 'oswald', sans-serif;
+        font-family: 'poppins', sans-serif;
+        margin: 20px;
+        }
+        .b1_p1{
+            font-size: 28px;
+            color:white;
+            margin-top: 10px;
+        }
+         .b1_p2{
+            font-size: 15px;
+            color: white;
+            margin-top: 20px;
+        }
+        
+        .b2 p{
+            
+            font-family: 'oswald', sans-serif;
+        font-family: 'poppins', sans-serif;
+        margin: 20px;
+
+        }
+        .b3 p{
+            
+            font-family: 'oswald', sans-serif;
+        font-family: 'poppins', sans-serif;
+        margin: 20px;
+
+        }
+        .b4 p{
+            
+            font-family: 'oswald', sans-serif;
+        font-family: 'poppins', sans-serif;
+        margin: 20px;
+
+        }
+        .b1 svg{
+            margin-top: 50px;
+            margin-left: 120px;
+        }
+        .b2 svg{
+            margin-top: 20px;
+            margin-left: 120px;
+        }
+        .b3 svg{
+            margin-top: 65px;
+            margin-left: 120px;
+        }
+        .b4 svg{
+            margin-left: 120px;
+        }
+        .f1{
+            margin-top: 10px;
+        }
+        .hob{
+            max-width: 70vw;
+            height: 15vh;
+            background-color: rgb(35, 34, 34);
+            margin-left: 32vh;
+        }
+        .f2{
+            margin-top: 10px;
+            color: white;
+            font-size: 25px;
+             font-family: 'oswald', sans-serif;
+        font-family: 'poppins', sans-serif;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: white;
+        padding: 0px 20px;
+        cursor: pointer;
+        }
+        .hob:hover{
+            background-color:  rgb(75, 72, 72);
+
+        }
+
+        .d1{
+            color: grey;
+            text-align: center;
+            margin-top: 70px;
+            font-size: 20px;
+            font-family: 'oswald', sans-serif;
+        font-family: 'poppins', sans-serif;
+        margin-bottom: 15px;
+}
+         .foot2{
+       
+       margin-left: 220px;
+        
+        }
+        .foot2 input{
+            padding-right: 400px;
+            border-width: 1px;
+        }
+        .foot3{
+            color: grey;
+            margin-left: 180px;
+            margin-top: 50px;
+            font-size: 18px;
+        
+        }
+        .foot3 a{
+          color: grey;  
+        }
+        .foot4{
+            color:rgb(191, 182, 182) ;
+            display: grid;
+            grid-template-columns:199px 141px 169px 200px;
+            grid-template-rows: 40px 40px 40px 40px;
+            margin: 70px 170px;
+            row-gap: 2px;
+            column-gap: 50px;
+            
+
+        }
+
+        
+        
+
+    
+
+
